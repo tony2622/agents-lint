@@ -1,0 +1,43 @@
+{
+  "name": "agents-lint",
+  "version": "0.1.0",
+  "description": "Static linter and security scanner for AGENTS.md, CLAUDE.md, SKILL.md, and mcp.json",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "agents-lint": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/linter.test.js",
+    "lint:self": "node ./bin/cli.js ."
+  },
+  "keywords": [
+    "agents-md",
+    "mcp",
+    "codex",
+    "claude-code",
+    "cursor",
+    "linter",
+    "security",
+    "sarif",
+    "ai-agents",
+    "static-analysis"
+  ],
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tony2622/agents-lint.git"
+  },
+  "homepage": "https://github.com/tony2622/agents-lint#readme",
+  "bugs": {
+    "url": "https://github.com/tony2622/agents-lint/issues"
+  },
+  "license": "MIT"
+}
